@@ -56,6 +56,7 @@ const translations = {
       ] },
       { id: 'hacking', name: '해킹 분야', items: [
         { date: '2026', title: 'L3m0n CTF 2026 (Quals)', badge: '예선 2등', url: 'https://ctftime.org/event/3485' },
+        { date: '2026', title: 'GlacierCTF 2026', badge: '62등', url: 'https://ctftime.org/event/3337' },
         { date: '2026', title: 'Hack.lu CTF 2026', badge: '24등', url: 'https://flu.xxx/' },
         { date: '2026', title: 'HITCON CTF 2026', badge: '15등', url: 'https://ctf2026.hitcon.org/' },
         { date: '2026', title: 'FAUST CTF 2026', badge: '60등' },
@@ -148,6 +149,7 @@ const translations = {
       ] },
       { id: 'hacking', name: 'Hacking', items: [
         { date: '2026', title: 'L3m0n CTF 2026 (Quals)', badge: '2nd in qualifiers', url: 'https://ctftime.org/event/3485' },
+        { date: '2026', title: 'GlacierCTF 2026', badge: '62nd place', url: 'https://ctftime.org/event/3337' },
         { date: '2026', title: 'Hack.lu CTF 2026', badge: '24th place', url: 'https://flu.xxx/' },
         { date: '2026', title: 'HITCON CTF 2026', badge: '15th place', url: 'https://ctf2026.hitcon.org/' },
         { date: '2026', title: 'FAUST CTF 2026', badge: '60th place' },
