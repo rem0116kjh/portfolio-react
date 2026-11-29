@@ -22,9 +22,9 @@ const translations = {
       blogTitle: 'Velog 기술 블로그', blogDescription: '개발, 보안, AI 관련 기술 글',
     },
     skills: [
-      { name: '언어', items: ['Python', 'JavaScript', 'TypeScript', 'Java'] },
+      { name: '언어', items: ['Python', 'JavaScript', 'TypeScript', 'Java', 'Rust'] },
       { name: '웹 프론트엔드', items: ['React', 'HTML', 'CSS'] },
-      { name: '앱 개발', items: ['Jetpack Compose'] },
+      { name: '앱 개발', items: ['Jetpack Compose', 'SeeSo (시선추적)'] },
       { name: '백엔드', items: ['FastAPI', 'Node.js', 'Firebase'] },
       { name: '보안 & AI', items: ['Ghidra', 'AI & ML', 'Robotics'] },
       { name: '개발 도구', items: ['Docker', 'GitHub'] },
@@ -116,8 +116,8 @@ const translations = {
       blogTitle: 'Velog Tech Blog', blogDescription: 'Technical writing on development, security, and AI',
     },
     skills: [
-      { name: 'Languages', items: ['Python', 'JavaScript', 'TypeScript', 'Java'] }, { name: 'Web Frontend', items: ['React', 'HTML', 'CSS'] },
-      { name: 'App Development', items: ['Jetpack Compose'] }, { name: 'Backend', items: ['FastAPI', 'Node.js', 'Firebase'] },
+      { name: 'Languages', items: ['Python', 'JavaScript', 'TypeScript', 'Java', 'Rust'] }, { name: 'Web Frontend', items: ['React', 'HTML', 'CSS'] },
+      { name: 'App Development', items: ['Jetpack Compose', 'SeeSo (Eye Tracking)'] }, { name: 'Backend', items: ['FastAPI', 'Node.js', 'Firebase'] },
       { name: 'Security & AI', items: ['Ghidra', 'AI & ML', 'Robotics'] }, { name: 'Developer Tools', items: ['Docker', 'GitHub'] },
     ],
     projects: [
