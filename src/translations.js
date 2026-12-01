@@ -13,7 +13,7 @@ const translations = {
       subtitle: '소프트웨어 개발 · AI · 보안을 공부하는 학생 개발자',
       schoolLabel: '학교', school: '경기자동차과학고등학교 3학년',
       majorLabel: '전공', major: '미래자동차과',
-      goalLabel: '목표', goal: '소프트웨어 엔지니어 / AI 엔지니어',
+      goalLabel: '목표', goal: '소프트웨어 엔지니어 / AI 엔지니어 / 정보보안 전문가',
       githubLabel: 'GitHub', emailLabel: '이메일',
     },
     sections: {
@@ -109,7 +109,7 @@ const translations = {
       subtitle: 'Student developer exploring software, AI, and cybersecurity',
       schoolLabel: 'School', school: 'Gyeonggi Automotive Science High School · Senior',
       majorLabel: 'Major', major: 'Future Automotive Engineering',
-      goalLabel: 'Goal', goal: 'Software Engineer / AI Engineer',
+      goalLabel: 'Goal', goal: 'Software Engineer / AI Engineer / Information Security Specialist',
       githubLabel: 'GitHub', emailLabel: 'Email',
     },
     sections: {
