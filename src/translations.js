@@ -26,7 +26,7 @@ const translations = {
       { name: '웹 프론트엔드', items: ['React', 'HTML', 'CSS'] },
       { name: '앱 개발', items: ['Jetpack Compose', 'SeeSo (시선추적)'] },
       { name: '백엔드', items: ['FastAPI', 'Node.js', 'Firebase'] },
-      { name: '보안 & AI', items: ['Ghidra', 'AI & ML', 'Robotics'] },
+      { name: '보안 & AI', items: ['Rev', 'Platform', 'Web', 'Ghidra', 'AI & ML', 'Robotics'] },
       { name: '개발 도구', items: ['Docker', 'GitHub'] },
     ],
     projects: [
@@ -120,7 +120,7 @@ const translations = {
     skills: [
       { name: 'Languages', items: ['Python', 'JavaScript', 'TypeScript', 'Java', 'Rust'] }, { name: 'Web Frontend', items: ['React', 'HTML', 'CSS'] },
       { name: 'App Development', items: ['Jetpack Compose', 'SeeSo (Eye Tracking)'] }, { name: 'Backend', items: ['FastAPI', 'Node.js', 'Firebase'] },
-      { name: 'Security & AI', items: ['Ghidra', 'AI & ML', 'Robotics'] }, { name: 'Developer Tools', items: ['Docker', 'GitHub'] },
+      { name: 'Security & AI', items: ['Rev', 'Platform', 'Web', 'Ghidra', 'AI & ML', 'Robotics'] }, { name: 'Developer Tools', items: ['Docker', 'GitHub'] },
     ],
     projects: [
       { id: 'ghas', name: 'GHAS Alimi', description: 'A daily-life support app for students at Gyeonggi Automotive Science High School, bringing school meals and schedules together.', category: 'Student life · Mobile app', tags: ['Android', 'iOS', 'NEIS API'], links: [{ label: 'Play Store', url: 'https://play.google.com/store/apps/details?id=kr.hs.ghas.ghason' }, { label: 'App Store', url: 'https://apps.apple.com/kr/app/ghas%EC%95%8C%EB%A6%AC%EB%AF%B8/id6779186783' }] },
