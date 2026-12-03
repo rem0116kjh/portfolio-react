@@ -80,10 +80,10 @@ export default function App() {
 
   useEffect(() => {
     document.documentElement.lang = language
-    document.title = en ? 'REM WORLD · Jinhyeong Kim | Developer Portfolio' : 'REM WORLD · 김진형 | 개발 포트폴리오'
+    document.title = en ? 'LUKA WORLD · Jinhyeong Kim | Developer Portfolio' : 'LUKA WORLD · 김진형 | 개발 포트폴리오'
     const description = en
-      ? 'Jinhyeong Kim (Rem). A student developer turning curiosity into projects across software, AI, and cybersecurity.'
-      : '호기심을 코드로 만드는 학생 개발자 김진형(Rem)의 세계. 웹·앱·AI·보안 프로젝트와 대회·자격, 활동 기록.'
+      ? 'Jinhyeong Kim (Luka). A student developer turning curiosity into projects across software, AI, and cybersecurity.'
+      : '호기심을 코드로 만드는 학생 개발자 김진형(Luka)의 세계. 웹·앱·AI·보안 프로젝트와 대회·자격, 활동 기록.'
     document.querySelector('meta[name="description"]')?.setAttribute('content', description)
     document.querySelector('meta[property="og:title"]')?.setAttribute('content', document.title)
     document.querySelector('meta[property="og:description"]')?.setAttribute('content', description)
@@ -126,8 +126,8 @@ export default function App() {
       <a className="skip-link" href="#main">{t.skipLink}</a>
       <header className="site-header">
         <div className="portfolio-container header-inner">
-          <a href="#top" className="header-welcome">WELCOME TO REM WORLD</a>
-          <a href="#top" className="site-logo" aria-label={en ? 'Rem World home' : 'Rem World 홈'}><span>REM</span><span>WORLD</span></a>
+          <a href="#top" className="header-welcome">WELCOME TO LUKA WORLD</a>
+          <a href="#top" className="site-logo" aria-label={en ? 'Luka World home' : 'Luka World 홈'}><span>LUKA</span><span>WORLD</span></a>
           <div className="header-controls">
             <span className="header-location">SEOUL · KR <span aria-hidden="true">✳</span></span>
             <button type="button" className="language-toggle" aria-label={t.languageLabel} onClick={() => { setLanguage(en ? 'ko' : 'en'); setCopyStatus('') }}>{t.languageButton}</button>
@@ -152,12 +152,12 @@ export default function App() {
           <div className="hero-universe"><div className="portfolio-container hero-inner">
             <div className="hero-copy">
               <p className="hero-kicker"><span aria-hidden="true" />PROGRAMMER · BUILDER · HACKER</p>
-              <p className="hero-welcome">HELLO, I’M REM.</p>
-              <h1 id="hero-heading">WELCOME TO<br /><span>REM WORLD.</span></h1>
+              <p className="hero-welcome">HELLO, I’M LUKA.</p>
+              <h1 id="hero-heading">WELCOME TO<br /><span>LUKA WORLD.</span></h1>
               <p className="hero-description">{en ? <><strong>I’m Jinhyeong Kim, a student developer.</strong><br />I build across web, apps, AI, and security.</> : <><strong>호기심을 코드로 만드는 학생 개발자, 김진형.</strong><br />웹과 앱을 만들고, AI와 보안의 세계를 탐구합니다.</>}</p>
               <div className="hero-actions">
                 <a href="#projects" className="primary-link">{en ? 'Explore my work' : '프로젝트 둘러보기'}<ArrowUpRight size={18} aria-hidden="true" /></a>
-                <a href="#about" className="hero-about-link">{en ? 'Meet Rem' : '나를 소개합니다'}<ArrowDown size={16} aria-hidden="true" /></a>
+                <a href="#about" className="hero-about-link">{en ? 'Meet Luka' : '나를 소개합니다'}<ArrowDown size={16} aria-hidden="true" /></a>
               </div>
             </div>
             <div className="hero-visual" aria-hidden="true"><span className="hero-orbit" /><span className="hero-orbit orbit-cross" /><img src={astronaut} alt="" width="560" height="510" fetchPriority="high" /><span className="hero-spark">✦</span><span className="hero-visual-label">EXPLORING THE UNKNOWN</span></div>
@@ -175,7 +175,7 @@ export default function App() {
         <section id="about" aria-labelledby="about-heading" className="portfolio-section about-section"><div className="portfolio-container">
           <SectionHeading id="about-heading" number="01" aside="A LITTLE ABOUT MY WORLD">{en ? 'About me' : '나를 소개합니다'}</SectionHeading>
           <div className="about-intro">
-            <div className="about-manifesto"><p>HELLO, I’M REM.</p><h3>{en ? <>Build.<br />Break.<br /><span>Learn again.</span></> : <>만들고,<br />부수고,<br /><span>다시 배우다.</span></>}</h3><p className="name-tag">김진형 <span>JINHYEONG KIM</span></p></div>
+            <div className="about-manifesto"><p>HELLO, I’M LUKA.</p><h3>{en ? <>Build.<br />Break.<br /><span>Learn again.</span></> : <>만들고,<br />부수고,<br /><span>다시 배우다.</span></>}</h3><p className="name-tag">김진형 <span>JINHYEONG KIM</span></p></div>
             <div className="about-prose"><h3>{en ? 'Curiosity starts with making.' : '궁금한 건, 직접 만들어 봅니다.'}</h3><p>{profile.bio}</p><p>{en ? <>From <strong>GHAS Alimi</strong> for school life to an open-source Linux environment and AI debate visualization, I explore my interests by building.</> : <>학교생활을 돕는 <strong>GHAS 알리미</strong>부터 오픈소스 Linux 환경, AI 토론 시각화까지. 궁금한 것을 직접 만들며 제 관심사의 범위를 넓혀가고 있습니다.</>}</p>
               <dl className="about-facts"><div><dt>{profile.schoolLabel}</dt><dd>{profile.school}</dd></div><div><dt>{profile.majorLabel}</dt><dd>{profile.major}</dd></div><div><dt>{profile.teamLabel}</dt><dd>{profile.team}</dd></div><div><dt>{profile.goalLabel}</dt><dd>{profile.goal}</dd></div></dl>
               <a className="text-link" href={profile.github} target="_blank" rel="noreferrer">{en ? 'Find me on GitHub' : 'GITHUB에서 만나기'}<ArrowUpRight size={18} aria-hidden="true" /></a>
@@ -225,7 +225,7 @@ export default function App() {
           <div className="email-copy"><button type="button" onClick={copyEmail}><Copy size={15} aria-hidden="true" />{en ? 'COPY EMAIL' : '이메일 주소 복사'}</button><span role="status" aria-live="polite">{copyStatus}</span></div>
         </div></section>
       </main>
-      <footer className="site-footer"><div className="portfolio-container"><a className="footer-logo" href="#top">REM WORLD.</a><p>© {new Date().getFullYear()} REM. BUILT WITH CURIOSITY.</p><a href="#top">{en ? 'BACK TO TOP ↑' : '맨 위로 ↑'}</a></div></footer>
+      <footer className="site-footer"><div className="portfolio-container"><a className="footer-logo" href="#top">LUKA WORLD.</a><p>© {new Date().getFullYear()} LUKA. BUILT WITH CURIOSITY.</p><a href="#top">{en ? 'BACK TO TOP ↑' : '맨 위로 ↑'}</a></div></footer>
     </div>
   )
 }

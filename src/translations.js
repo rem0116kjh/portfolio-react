@@ -6,7 +6,7 @@ const translations = {
     navLabel: '주요 메뉴',
     nav: { projects: '프로젝트', awards: '대회·자격', activities: '활동' },
     profile: {
-      name: 'Rem', koreanName: '김진형',
+      name: 'Luka', koreanName: '김진형',
       role: 'Programmer & Builder & Hacker',
       github: 'https://github.com/rem0116kjh', velog: 'https://velog.io/@luka0116kjh/posts', email: 'kjh08116@naver.com',
       bio: '안녕하세요. 만들고, 부수고, 다시 배우며 성장하는 김진형입니다. 웹부터 AI, 로봇, 보안까지 궁금한 것을 직접 프로젝트로 만들어 봅니다.',
@@ -104,7 +104,7 @@ const translations = {
     navLabel: 'Primary navigation',
     nav: { projects: 'Projects', awards: 'Awards & Certifications', activities: 'Activities' },
     profile: {
-      name: 'Rem', koreanName: 'Jinhyeong Kim',
+      name: 'Luka', koreanName: 'Jinhyeong Kim',
       role: 'Programmer & Builder & Hacker',
       github: 'https://github.com/rem0116kjh', velog: 'https://velog.io/@luka0116kjh/posts', email: 'kjh08116@naver.com',
       bio: 'Hi, I’m Jinhyeong Kim. I grow by building, breaking, and learning again. I turn my curiosity about the web, AI, robotics, and security into hands-on projects.',

@@ -68,13 +68,13 @@ export default function MacTerminal({ profile, skillCategories, language = 'ko' 
   }
 
   return (
-    <section className="mac-desktop" aria-label={en ? 'Meet Rem in the terminal' : '터미널로 만나는 Rem'}>
+    <section className="mac-desktop" aria-label={en ? 'Meet Luka in the terminal' : '터미널로 만나는 Luka'}>
       <div className="mac-window mac-terminal">
-        <WindowBar title="Rem — zsh" icon={Terminal} />
+        <WindowBar title="Luka — zsh" icon={Terminal} />
         <div ref={logRef} className="terminal-log" role="log" aria-label={en ? 'Terminal output' : '터미널 출력'} tabIndex={0}>
           {history.map((entry) => (
             <div key={entry.id} className="terminal-entry">
-              <p><span className="terminal-prompt">Rem@macbook</span> <span className="terminal-path">~ %</span> {entry.command}</p>
+              <p><span className="terminal-prompt">Luka@macbook</span> <span className="terminal-path">~ %</span> {entry.command}</p>
               <p className="terminal-output">{entry.kind === 'identity' ? `${profile.name} · ${profile.role}` : entry.kind === 'bio' ? profile.bio : entry.output}</p>
             </div>
           ))}
