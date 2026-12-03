@@ -13,6 +13,7 @@ const translations = {
       subtitle: '소프트웨어 개발 · AI · 보안을 공부하는 학생 개발자',
       schoolLabel: '학교', school: '경기자동차과학고등학교 3학년',
       majorLabel: '전공', major: '미래자동차과',
+      teamLabel: '소속', team: 'Hwalbin',
       goalLabel: '목표', goal: '소프트웨어 엔지니어 / AI 엔지니어 / 정보보안 전문가',
       githubLabel: 'GitHub', emailLabel: '이메일',
     },
@@ -74,6 +75,7 @@ const translations = {
     ],
     activityGroups: [
       { id: 'development', name: '개발 분야', items: [
+        { date: '2026', title: 'Hwalbin 공식 웹사이트 제작', badge: '개발', url: 'https://hwalbin.team/' },
         { date: '2026', title: '흐르르 애플리케이션 플랫폼', badge: '개발' },
         { date: '2024', title: '인공지능 창업체험과 특강', badge: '교육' },
         { date: '2024', title: '앱인벤터·메이커 활동', badge: '프로젝트' },
@@ -109,6 +111,7 @@ const translations = {
       subtitle: 'Student developer exploring software, AI, and cybersecurity',
       schoolLabel: 'School', school: 'Gyeonggi Automotive Science High School · Senior',
       majorLabel: 'Major', major: 'Future Automotive Engineering',
+      teamLabel: 'Team', team: 'Hwalbin',
       goalLabel: 'Goal', goal: 'Software Engineer / AI Engineer / Information Security Specialist',
       githubLabel: 'GitHub', emailLabel: 'Email',
     },
@@ -167,6 +170,7 @@ const translations = {
     ],
     activityGroups: [
       { id: 'development', name: 'Development', items: [
+        { date: '2026', title: 'Built the official Hwalbin website', badge: 'Development', url: 'https://hwalbin.team/' },
         { date: '2026', title: 'Heureureu Application Platform', badge: 'Development' },
         { date: '2024', title: 'AI Startup Experience & Lectures', badge: 'Training' },
         { date: '2024', title: 'App Inventor & Maker Activities', badge: 'Project' },

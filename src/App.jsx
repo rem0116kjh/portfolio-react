@@ -177,7 +177,7 @@ export default function App() {
           <div className="about-intro">
             <div className="about-manifesto"><p>HELLO, I’M REM.</p><h3>{en ? <>Build.<br />Break.<br /><span>Learn again.</span></> : <>만들고,<br />부수고,<br /><span>다시 배우다.</span></>}</h3><p className="name-tag">김진형 <span>JINHYEONG KIM</span></p></div>
             <div className="about-prose"><h3>{en ? 'Curiosity starts with making.' : '궁금한 건, 직접 만들어 봅니다.'}</h3><p>{profile.bio}</p><p>{en ? <>From <strong>GHAS Alimi</strong> for school life to an open-source Linux environment and AI debate visualization, I explore my interests by building.</> : <>학교생활을 돕는 <strong>GHAS 알리미</strong>부터 오픈소스 Linux 환경, AI 토론 시각화까지. 궁금한 것을 직접 만들며 제 관심사의 범위를 넓혀가고 있습니다.</>}</p>
-              <dl className="about-facts"><div><dt>{profile.schoolLabel}</dt><dd>{profile.school}</dd></div><div><dt>{profile.majorLabel}</dt><dd>{profile.major}</dd></div><div><dt>{profile.goalLabel}</dt><dd>{profile.goal}</dd></div></dl>
+              <dl className="about-facts"><div><dt>{profile.schoolLabel}</dt><dd>{profile.school}</dd></div><div><dt>{profile.majorLabel}</dt><dd>{profile.major}</dd></div><div><dt>{profile.teamLabel}</dt><dd>{profile.team}</dd></div><div><dt>{profile.goalLabel}</dt><dd>{profile.goal}</dd></div></dl>
               <a className="text-link" href={profile.github} target="_blank" rel="noreferrer">{en ? 'Find me on GitHub' : 'GITHUB에서 만나기'}<ArrowUpRight size={18} aria-hidden="true" /></a>
             </div>
           </div>
